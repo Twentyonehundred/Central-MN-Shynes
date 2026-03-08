@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central MN Shynes</title>
+    
+    <!-- Import Google Fonts: Sigmar for headings, Open Sans for paragraphs -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400..800;1,400..800&family=Sigmar&display=swap" rel="stylesheet">
+
+    <!-- Using Tailwind CSS for highly efficient, mobile-first styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Small custom tweak to hide the default details marker natively in webkit */
+        details > summary { list-style: none; }
+        details > summary::-webkit-details-marker { display: none; }
+        
+        /* Apply base fonts */
+        body { font-family: 'Open Sans', sans-serif; }
+        .font-sigmar { font-family: 'Sigmar', cursive; font-weight: 400; }
+    </style>
+</head>
+<body class="bg-[#F5E6E2] text-[#4A2E20] antialiased min-h-screen pb-12 selection:bg-[#3B3186] selection:text-white">
+
+    <!-- Main Container: Keeps content readable on mobile and centered on larger screens -->
+    <main class="max-w-2xl mx-auto px-4 sm:px-6 pt-10">
+
+        <!-- Title -->
+        <h1 class="text-5xl sm:text-6xl text-center text-[#82321E] mb-6 font-sigmar drop-shadow-sm leading-tight">
+            Central MN Shynes
+        </h1>
+
+        <!-- Hero Image (Almost full width) -->
+        <div class="w-[95%] mx-auto mb-10 relative">
+            <img 
+                src="family.png" 
+                alt="Portrait of a local immigrant family" 
+                class="relative w-full h-auto object-cover rounded-xl border-4 border-[#82321E] shadow-[6px_6px_0px_0px_rgba(130,50,30,0.15)] bg-[#FAF2F0]"
+            >
+        </div>
+
+        <!-- Subtitle -->
+        <p class="text-lg sm:text-xl text-center font-semibold leading-relaxed mb-10 px-2 text-[#4A2E20]">
+            A concert and silent auction to support immigrant families of central MN
+        </p>
+
+        <!-- Top Ticket Button -->
+        <div class="text-center mb-12">
+            <a href="#TICKET_LINK_HERE" class="inline-flex justify-center items-center bg-[#82321E] border-2 border-[#82321E] text-[#F5E6E2] hover:bg-[#F5E6E2] hover:text-[#82321E] font-bold text-lg py-3 px-10 rounded-xl shadow-[4px_4px_0px_0px_#4A2E20] hover:shadow-[0px_0px_0px_0px_#4A2E20] hover:translate-y-[4px] hover:translate-x-[4px] transition-all">
+                Buy Tickets Now
+                <svg class="w-5 h-5 ml-2 -mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+            </a>
+        </div>
+
+        <!-- Event Info Card -->
+        <section class="bg-[#FAF2F0] rounded-2xl border-2 border-[#82321E] p-6 sm:p-8 mb-10 shadow-[6px_6px_0px_0px_rgba(130,50,30,0.15)]">
+            
+            <div class="text-center border-b-2 border-[#82321E]/10 pb-6 mb-6">
+                <h2 class="text-3xl text-[#3B3186] font-sigmar mb-2">Event Details</h2>
+                <p class="text-lg font-bold text-[#4A2E20]">March 29, 2026</p>
+                <p class="text-[#4A2E20]/80 font-medium">Pioneer Place, St. Cloud, MN</p>
+            </div>
+
+            <ul class="space-y-2 font-medium text-center sm:text-left max-w-md mx-auto mb-8">
+                <li class="flex flex-col sm:flex-row sm:justify-between items-center p-2 hover:bg-[#F5E6E2] rounded-lg transition-colors gap-2 sm:gap-4">
+                    <span class="text-[#82321E] text-sm font-extrabold uppercase tracking-wider sm:text-left">Art Auction at B Side Cafe</span>
+                    <span class="text-[#4A2E20] shrink-0 text-center sm:text-right">10:00 am - 2:00 pm</span>
+                </li>
+                <li class="flex flex-col sm:flex-row sm:justify-between items-center p-2 border-t-2 border-[#82321E]/5 hover:bg-[#F5E6E2] rounded-lg transition-colors gap-2 sm:gap-4">
+                    <span class="text-[#82321E] text-sm font-extrabold uppercase tracking-wider sm:text-left">Silent Auction</span>
+                    <span class="text-[#4A2E20] shrink-0 text-center sm:text-right">3:00 pm - 9:00 pm</span>
+                </li>
+                <li class="flex flex-col sm:flex-row sm:justify-between items-center p-2 border-t-2 border-[#82321E]/5 hover:bg-[#F5E6E2] rounded-lg transition-colors gap-2 sm:gap-4">
+                    <span class="text-[#82321E] text-sm font-extrabold uppercase tracking-wider sm:text-left">VIP Experience</span>
+                    <span class="text-[#4A2E20] shrink-0 text-center sm:text-right">4:00 pm - 5:30 pm</span>
+                </li>
+                <li class="flex flex-col sm:flex-row sm:justify-between items-center p-2 border-t-2 border-[#82321E]/5 hover:bg-[#F5E6E2] rounded-lg transition-colors gap-2 sm:gap-4">
+                    <span class="text-[#82321E] text-sm font-extrabold uppercase tracking-wider sm:text-left">Concert</span>
+                    <span class="text-[#4A2E20] shrink-0 text-center sm:text-right">5:30 pm - 8:30 pm</span>
+                </li>
+            </ul>
+
+            <div class="space-y-4 text-sm sm:text-base leading-relaxed bg-[#F5E6E2] p-5 rounded-xl border border-[#82321E]/10">
+                <p>
+                    Concert will feature <a href="https://michaelshynes.com" target="_blank" rel="noopener noreferrer" class="font-bold text-[#3B3186] hover:text-[#82321E] hover:underline transition-colors">Michael Shynes</a>, comedian <a href="https://www.instagram.com/jasonschommer" target="_blank" rel="noopener noreferrer" class="font-bold text-[#3B3186] hover:text-[#82321E] hover:underline transition-colors">Jason Schommer</a>, speakers from <a href="https://www.feyjusticiamn.com" target="_blank" rel="noopener noreferrer" class="font-bold text-[#3B3186] hover:text-[#82321E] hover:underline transition-colors">Fe y Justicia</a> and <a href="https://www.fahan.org" target="_blank" rel="noopener noreferrer" class="font-bold text-[#3B3186] hover:text-[#82321E] hover:underline transition-colors">Fahan</a>, and a local immigrant's story.
+                </p>
+                <p>
+                    VIP tickets will be sold and include a meet and greet with <a href="https://michaelshynes.com" target="_blank" rel="noopener noreferrer" class="font-bold text-[#3B3186] hover:text-[#82321E] hover:underline transition-colors">Michael Shynes</a> and other performers in the Blue Goose Speakeasy.
+                </p>
+            </div>
+
+            <div class="mt-6 p-4 border-l-4 border-[#3B3186] bg-[#3B3186]/10 rounded-r-xl">
+                <p class="text-[#3B3186] text-sm sm:text-base italic font-bold">
+                    The goal of this event is to raise money for local families; we want the event to remain positive and discourage any negativity towards other groups.
+                </p>
+            </div>
+        </section>
+
+        <!-- Bottom Ticket Button -->
+        <div class="text-center mb-16">
+            <a href="#TICKET_LINK_HERE" class="inline-flex justify-center items-center bg-[#82321E] border-2 border-[#82321E] text-[#F5E6E2] hover:bg-[#F5E6E2] hover:text-[#82321E] font-bold text-lg py-3 px-10 rounded-xl shadow-[4px_4px_0px_0px_#4A2E20] hover:shadow-[0px_0px_0px_0px_#4A2E20] hover:translate-y-[4px] hover:translate-x-[4px] transition-all">
+                Buy Tickets Now
+                <svg class="w-5 h-5 ml-2 -mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 5l8 8-8 8M4 13h18"></path></svg>
+            </a>
+        </div>
+
+        <!-- Expandable Sections (Accordions using native HTML details/summary for efficiency) -->
+        <section class="space-y-5 mb-16">
+            
+            <!-- Why Now? -->
+            <details class="group bg-[#FAF2F0] rounded-xl border-2 border-[#82321E] overflow-hidden shadow-[4px_4px_0px_0px_rgba(130,50,30,0.15)] transition-all duration-300">
+                <summary class="flex justify-between items-center text-xl cursor-pointer p-5 font-sigmar text-[#3B3186] bg-[#FAF2F0] hover:bg-[#F5E6E2] transition-colors">
+                    Why now?
+                    <span class="transition-transform duration-300 group-open:-rotate-180 text-[#82321E] bg-[#F5E6E2] p-1.5 rounded-full border border-[#82321E]/20">
+                        <!-- Down chevron icon -->
+                        <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"/></svg>
+                    </span>
+                </summary>
+                <div class="p-6 text-[#4A2E20] leading-relaxed border-t-2 border-[#82321E]/10 space-y-4 bg-transparent">
+                    <p>
+                        Many immigrant families are struggling to pay rent and afford groceries due to losing jobs or not feeling safe to work. Local non-profits have been collecting food, but donations and supplies are dwindling.
+                    </p>
+                    <p>
+                        All funds will go to local organizations who are providing mutual aid funds to immigrant families for groceries or rent relief. Central Minnesota Community Foundation has partnered with us to be the fiscal host for the event.
+                    </p>
+                </div>
+            </details>
+
+            <!-- Who we are -->
+            <details class="group bg-[#FAF2F0] rounded-xl border-2 border-[#82321E] overflow-hidden shadow-[4px_4px_0px_0px_rgba(130,50,30,0.15)] transition-all duration-300">
+                <summary class="flex justify-between items-center text-xl cursor-pointer p-5 font-sigmar text-[#3B3186] bg-[#FAF2F0] hover:bg-[#F5E6E2] transition-colors">
+                    Who we are
+                    <span class="transition-transform duration-300 group-open:-rotate-180 text-[#82321E] bg-[#F5E6E2] p-1.5 rounded-full border border-[#82321E]/20">
+                        <!-- Down chevron icon -->
+                        <svg fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><polyline points="6 9 12 15 18 9"/></svg>
+                    </span>
+                </summary>
+                <div class="p-6 text-[#4A2E20] leading-relaxed border-t-2 border-[#82321E]/10 space-y-4 bg-transparent">
+                    <p>
+                        Central MN Shynes is made up of community members who saw a need for rent relief and mutual aid. Our planning committee includes Dawn Yilek, Aaron Decker, Sarah Decker, Aric Putnam, Anne Meyer and Madie Hynes. 
+                    </p>
+                    <p class="font-bold">
+                        Contact: <a href="mailto:CentralMNShynes@gmail.com" class="text-[#3B3186] hover:text-[#82321E] hover:underline transition-colors">CentralMNShynes@gmail.com</a>
+                    </p>
+                </div>
+            </details>
+
+        </section>
+
+        <!-- Partner Organizations Logos -->
+        <section class="border-t-2 border-[#82321E]/20 pt-10 text-center">
+            <h3 class="font-sigmar text-xl text-[#82321E] tracking-wider mb-8">Partner Organizations</h3>
+            
+            <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-10">
+                <a href="https://www.communitygiving.org/foundation/cmcf" target="_blank" rel="noopener noreferrer" class="block opacity-70 grayscale transition-all duration-300 hover:scale-105 hover:grayscale-0 hover:opacity-100">
+                    <img src="partner-logos/community-foundation.png" alt="Community Foundation Logo" class="h-12 sm:h-16 w-auto object-contain" />
+                </a>
+                <a href="https://www.feyjusticiamn.com" target="_blank" rel="noopener noreferrer" class="block opacity-70 grayscale transition-all duration-300 hover:scale-105 hover:grayscale-0 hover:opacity-100">
+                    <img src="partner-logos/fey.png" alt="Fe y Justicia Logo" class="h-12 sm:h-16 w-auto object-contain" />
+                </a>
+                <a href="https://www.fahan.org" target="_blank" rel="noopener noreferrer" class="block opacity-70 grayscale transition-all duration-300 hover:scale-105 hover:grayscale-0 hover:opacity-100">
+                    <img src="partner-logos/fahan.png" alt="Fahan Logo" class="h-12 sm:h-16 w-auto object-contain" />
+                </a>
+                <a href="https://www.bsidecafemn.com" target="_blank" rel="noopener noreferrer" class="block opacity-70 grayscale transition-all duration-300 hover:scale-105 hover:grayscale-0 hover:opacity-100">
+                    <img src="partner-logos/bside.png" alt="B Side Cafe Logo" class="h-12 sm:h-16 w-auto object-contain" />
+                </a>
+                <a href="http://arroymn.com" target="_blank" rel="noopener noreferrer" class="block opacity-70 grayscale transition-all duration-300 hover:scale-105 hover:grayscale-0 hover:opacity-100">
+                    <img src="partner-logos/arroy.png" alt="Arroy Logo" class="h-12 sm:h-16 w-auto object-contain" />
+                </a>
+                <a href="https://ppfive.com" target="_blank" rel="noopener noreferrer" class="block opacity-70 grayscale transition-all duration-300 hover:scale-105 hover:grayscale-0 hover:opacity-100">
+                    <img src="partner-logos/pioneer.png" alt="Pioneer Place Logo" class="h-12 sm:h-16 w-auto object-contain" />
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
